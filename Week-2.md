@@ -17,6 +17,14 @@ Hier het concept die ik heb gemaakt in Figma:
 Om deze visualisatie te maken heb ik natuurlijk data nodig dus ik ben gaan kijken voor een API. Ik dacht die gevonden te hebben via http://ergast.com/mrd/ maar helaas was het niet mogelijk om per race de resultaten op te halen. Ik was dus genoodzaakt om een eigen dataset te maken inclusief API. Dat heb ik gedaan en deze is te zien via de volgende link:
 https://docs.google.com/spreadsheets/d/1jmeYXeE-VrP_qJgBJFZyrcz4e3OAIo9IkDAMAR4h2Ek/edit#gid=0.
 
+Nadat ik mijn Google Sheet heb gemaakt en ingevuld met alle data die ik wil hebben, kan ik dit gaan omzetten naar een API.
+
+Wat ik daarvoor moet doen is de id van mijn document kopiëren en de naam van de tab onthouden.
+Vervolgens zet ik deze op de volgende manier neer:
+`https://opensheet.elk.sh/spreadsheet_id/tab_name`
+
+Deze link kan ik vervolgens gebruiken met de fetch methode in javascript.
+
 ## College
 Deze week hadden we een gast college van Cas Obdamn. Cas is een Data Engineer voor DEPT Agency. Hij kwam vertellen over hoe ze bij DEPT omgaan met data van een klant.
 
