@@ -21,7 +21,22 @@ Verder heb ik meer geleerd over css scroll-snap door deze video te kijken:
 Ik heb er nog niet mee geoefend maar ik ben zeker van plan om dit later gaan verwerken in mijn project.
 
 ## College
-Deze week was Roos Verkade, Software Engineer bij NOSop3, te gast. Zij is degene die de Interactives van NOSop3 bouwt. Meer vind je op de [Interactives](https://github.com/maxvl3/data-visualisatie/wiki/interactives) pagina.
+Deze week was Roos Verkade, Software Engineer bij NOSop3, te gast. Zij is degene die de Interactives van NOSop3 bouwt.
+
+Een interactive is een verhaal waarbij er enige vorm van interactie van de lezer verwacht wordt om het te kunnen begrijpen. Het zijn dus kleine webapplicaties met een nieuwsartikel erin verwerkt.
+
+Stappenplan:
+
+1. Wat is je centrale vraag?<br>
+Houd deze concreet. Wat voor soort verhaal wil je vertellen?
+
+2. Hoe maak je je verhaal interactief?<br>
+* Hoeveel tijd heb ik?
+* Welke data mis ik?
+* Welke techniek wil ik gebruiken?
+
+3. Hoe wil je het visualiseren?<br>
+Kan zowel met een grafiek zijn, als op een totaal andere manier.
 
 ## Bereikt
 Ik kan de basis van gsap
