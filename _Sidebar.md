@@ -15,7 +15,6 @@
 * [SVG](https://github.com/maxvl3/data-visualisatie/wiki/svg)
 * [Data in Practice](https://github.com/maxvl3/data-visualisatie/wiki/data-in-practice)
 * [Terminology](https://github.com/maxvl3/data-visualisatie/wiki/terminology)
-* [Nature Based Solutions](https://github.com/maxvl3/data-visualisatie/wiki/nature-based-solutions)
 * [Storytelling](https://github.com/maxvl3/data-visualisatie/wiki/storytelling)
 * [Interactives](https://github.com/maxvl3/data-visualisatie/wiki/interactives)
 * [Deployment](https://github.com/maxvl3/data-visualisatie/wiki/deployment)
