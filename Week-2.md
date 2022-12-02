@@ -18,7 +18,20 @@ Om deze visualisatie te maken heb ik natuurlijk data nodig dus ik ben gaan kijke
 https://docs.google.com/spreadsheets/d/1jmeYXeE-VrP_qJgBJFZyrcz4e3OAIo9IkDAMAR4h2Ek/edit#gid=0.
 
 ## College
-Deze week hadden we een gast college van Cas Obdamn, een samenvatting vind je op de [Data in Practice](https://github.com/maxvl3/data-visualisatie/wiki/data-in-practice) pagina. Cas is een Data Engineer voor DEPT Agency. Hij kwam vertellen over hoe ze bij DEPT omgaan met data van een klant.
+Deze week hadden we een gast college van Cas Obdamn. Cas is een Data Engineer voor DEPT Agency. Hij kwam vertellen over hoe ze bij DEPT omgaan met data van een klant.
+
+Er zijn 4 elementen bij DEPT:
+
+* Customer Data
+* Business Intelligence
+* Machine Learning
+* Data Activation
+
+Er zijn 3 manieren van machine learning:
+
+* Supervised Learning → Je geeft een opdracht mee
+* Unsupervised Learning → Je laat de computer zelf leren
+* Reinforcement → Erg moeilijk om uit te leggen
 
 ## Bereikt
 * Onderwerp gevonden voor mijn data visualisatie
