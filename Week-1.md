@@ -15,7 +15,7 @@ Vrijdag oefening over map reduce filter:
 * https://codepen.io/MaxJoey/pen/KKepZPV
 
 ## College
-Door Vincent Vijn zijn we deze week geïntroduceerd in SVG’s, Scalable Vector Graphics. Meer daarover op de [SVG](https://github.com/maxvl3/data-visualisatie/wiki/svg) pagina.
+Door Vincent Vijn zijn we deze week geïntroduceerd over SVG’s, Scalable Vector Graphics.
 
 SVG is een populair bestandstype voor de weergave van tweedimensionale afbeeldingen, grafieken en illustraties op websites. Het is een vectorbestand, dus je kunt het vergroten en verkleinen zonder verlies van resolutie.
 
