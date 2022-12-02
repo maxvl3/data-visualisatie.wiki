@@ -19,6 +19,5 @@
 * [Deployment](https://github.com/maxvl3/data-visualisatie/wiki/deployment)
 
 ## 🕵️ Research
-* [Concept](https://github.com/maxvl3/data-visualisatie/wiki/concept)
 * [API](https://github.com/maxvl3/data-visualisatie/wiki/api)
 * [D3.js](https://github.com/maxvl3/data-visualisatie/wiki/d3.js)
