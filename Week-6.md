@@ -9,6 +9,7 @@ Mijn data visualisatie had tot begin deze week nog nauwelijks styling. Deze week
 Ik heb ook nog kleine wijzigen gemaakt aan de styling van mijn barchart. Zo zijn de kleuren nu anders en hebben de bars meer ruimte gekregen van elkaar.
 
 Uiteindelijk is de styling van mijn data visualisatie er zo uit te komen zien:
+
 ![banner](https://user-images.githubusercontent.com/94384526/205285616-e3951811-47df-45b2-8a12-a947ab1fda62.png)
 
 Als aller laatste heb ik mijn code opgeschoond en handige comment toegevoegd. Al mijn code heb ik netjes geformatteerd met Prettier: https://prettier.io/.
